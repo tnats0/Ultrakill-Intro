@@ -2,7 +2,6 @@
 
 A modular and customizable intro simulation inspired by the game **Ultrakill**. Hope you'll like it :)
 
-
 You can easily extend the project by adding new modules.
 
 
