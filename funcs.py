@@ -13,7 +13,6 @@ from rich.text import *
 
 console = Console(highlight=False,color_system="windows")
 
-
 styles = {
 
     "green":"b Green",
@@ -21,7 +20,6 @@ styles = {
     "red-u":"b Red u",
     "red-s":"b red s",
     "default":"b White",
-
 
 }
 
