@@ -47,6 +47,7 @@ def glitch_type(text1:Text,text2:Text,typing,newline:bool=True):
 
     glitched_text = Text(generate_glitch_string(len(text1)),style="bold white on red")
 
+
     deleting(len(text1))
 
     console.print(glitched_text,end="")
